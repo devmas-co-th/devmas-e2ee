@@ -4,6 +4,9 @@ mod error;
 mod kdf;
 mod memory;
 
+pub use crypto::{
+    AUTH_TAG_LENGTH, EncryptedPayload, KEY_LENGTH, NONCE_LENGTH, decrypt, encrypt, generate_nonce,
+};
 pub use error::E2eeError;
 pub use kdf::{KdfParams, derive_key, generate_salt};
 

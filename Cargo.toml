@@ -3,14 +3,28 @@ name = "devmas-e2ee"
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
+description = "Small, auditable Rust WebAssembly E2EE engine."
+repository = "https://github.com/devmas-co-th/devmas-e2ee"
 
 [lib]
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
+# WASM
 wasm-bindgen = "0.2"
+
+# Crypto
 argon2 = "0.5"
 chacha20poly1305 = "0.10"
+
+# Random
 getrandom = { version = "0.2", features = ["js"] }
+
+# Zeroize secret memory
 zeroize = { version = "1", features = ["derive"] }
+
+# Error handling
 thiserror = "2"
+
+[dev-dependencies]
+hex = "0.4"
